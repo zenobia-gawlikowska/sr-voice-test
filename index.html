@@ -118,5 +118,55 @@
       </button>
       <p class="ask" lang="en">Polish or English?</p>
     </section>
+
+    <div lang="en">
+      <h2 style="margin-top: 2rem">
+        Sanity check: these should all be read with the ENGLISH voice
+      </h2>
+      <p>
+        They contain Polish words but are marked as English or as an unknown
+        language. If you hear them in Polish too, NVDA is not switching voices
+        and the results above don't tell us anything.
+      </p>
+    </div>
+
+    <section>
+      <h2 lang="en">7. English sentence marked as English</h2>
+      <p lang="en">This is a normal English sentence.</p>
+      <p class="ask" lang="en">Read with the Down arrow. Should be English.</p>
+    </section>
+
+    <section>
+      <h2 lang="en">8. Polish sentence marked as English</h2>
+      <p lang="en">To jest zwykły tekst strony po polsku.</p>
+      <p class="ask" lang="en">
+        Read with the Down arrow. Should be English (Polish words with an
+        English accent).
+      </p>
+    </section>
+
+    <section>
+      <h2 lang="en">9. Button with visible Polish text, marked as English</h2>
+      <button lang="en">Otwórz ustawienia zadania</button>
+      <p class="ask" lang="en">Tab to it. Should be English.</p>
+    </section>
+
+    <section>
+      <h2 lang="en">10. Icon button with a Polish label, marked as English</h2>
+      <button class="icon-btn" lang="en" aria-label="Otwórz ustawienia zadania">
+        <span aria-hidden="true">⚙</span>
+      </button>
+      <p class="ask" lang="en">Tab to it. Should be English.</p>
+    </section>
+
+    <section>
+      <h2 lang="en">
+        11. Polish sentence marked as an unknown language (lang="")
+      </h2>
+      <p lang="">To jest zwykły tekst strony po polsku.</p>
+      <p class="ask" lang="en">
+        Read with the Down arrow. Should be the main (English) voice.
+      </p>
+    </section>
   </body>
 </html>
