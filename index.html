@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi-FI">
+<html lang="pl-PL">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -46,55 +46,58 @@
     <div lang="en">
       <h1>Screen reader voice test</h1>
       <p>
-        This page is in Finnish. Press <b>Tab</b> to go to each numbered button
+        This page is in Polish. Press <b>Tab</b> to go to each numbered button
         and listen:
         <b
-          >is the Finnish text read with a Finnish voice, or with an English
+          >is the Polish text read with a Polish voice, or with an English
           voice?</b
         >
-        Write down Finnish or English for each number.
+        Write down Polish or English for each number.
       </p>
       <p>
-        NVDA: first turn on NVDA menu → Preferences → Settings → Speech →
-        "Automatic language switching".
+        Before you start, in NVDA → Preferences → Settings → Speech: choose an
+        <b>English</b> voice as the main voice, and turn on "Automatic language
+        switching". If the main voice is Polish, everything sounds Polish and
+        the test shows nothing.
       </p>
+      <p><a href="fi.html">Finnish version</a></p>
     </div>
 
     <section>
       <h2 lang="en">1. Check first: normal text</h2>
-      <p>Tämä on tavallista sivun tekstiä suomeksi.</p>
+      <p>To jest zwykły tekst strony po polsku.</p>
       <p class="ask" lang="en">
-        Read this line with the Down arrow. It should be Finnish. If it is
+        Read this line with the Down arrow. It should be Polish. If it is
         English, the setup is wrong: stop here.
       </p>
     </section>
 
     <section>
       <h2 lang="en">2. Button with visible text</h2>
-      <button>Avaa tehtävän asetukset</button>
-      <p class="ask" lang="en">Finnish or English?</p>
+      <button>Otwórz ustawienia zadania</button>
+      <p class="ask" lang="en">Polish or English?</p>
     </section>
 
     <section>
       <h2 lang="en">3. Icon button, as it is today</h2>
-      <button class="icon-btn" aria-label="Avaa tehtävän asetukset">
+      <button class="icon-btn" aria-label="Otwórz ustawienia zadania">
         <span aria-hidden="true">⚙</span>
       </button>
-      <p class="ask" lang="en">Finnish or English?</p>
+      <p class="ask" lang="en">Polish or English?</p>
     </section>
 
     <section>
       <h2 lang="en">
         4. Icon button with an extra tooltip text, as it is today
       </h2>
-      <button class="icon-btn" aria-label="Asetukset" aria-describedby="tip4">
+      <button class="icon-btn" aria-label="Ustawienia" aria-describedby="tip4">
         <span aria-hidden="true">⚙</span>
       </button>
       <span id="tip4" hidden
-        >Avaa tehtävän asetukset ja valitse oikeat vastaukset</span
+        >Otwórz ustawienia zadania i wybierz poprawne odpowiedzi</span
       >
       <p class="ask" lang="en">
-        You hear a short name, then a longer sentence. Finnish or English — for
+        You hear a short name, then a longer sentence. Polish or English — for
         each?
       </p>
     </section>
@@ -103,17 +106,17 @@
       <h2 lang="en">5. Icon button, proposed fix</h2>
       <button class="icon-btn">
         <span aria-hidden="true">⚙</span
-        ><span class="visually-hidden">Avaa tehtävän asetukset</span>
+        ><span class="visually-hidden">Otwórz ustawienia zadania</span>
       </button>
-      <p class="ask" lang="en">Finnish or English?</p>
+      <p class="ask" lang="en">Polish or English?</p>
     </section>
 
     <section>
       <h2 lang="en">6. Icon button, another possible fix</h2>
       <button class="icon-btn">
-        <span role="img" aria-label="Avaa tehtävän asetukset">⚙</span>
+        <span role="img" aria-label="Otwórz ustawienia zadania">⚙</span>
       </button>
-      <p class="ask" lang="en">Finnish or English?</p>
+      <p class="ask" lang="en">Polish or English?</p>
     </section>
   </body>
 </html>
